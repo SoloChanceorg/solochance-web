@@ -54,6 +54,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&text=Bitaxe&display=swap" rel="stylesheet">
 
     <title>SoloChance.org — Solo Mining Chance Calculator</title>
 
@@ -703,6 +704,169 @@
             box-shadow: 0 4px 12px rgba(10,193,142,.35);
         }
 
+        /* ── WildWatts partner banner ───────────────────────────────── */
+        .ww-wrap { margin-top: 20px; }
+
+        .ww-panel {
+            background: rgba(241, 88, 0, 0.035);
+            border-color: rgba(241, 88, 0, 0.28);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ww-panel::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 4px; height: 100%;
+            background: #F15800;
+        }
+
+        .ww-body {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            padding-left: 12px;
+        }
+
+        .ww-scene {
+            width: 100%;
+            aspect-ratio: 800 / 290;
+            border-radius: 10px;
+            overflow: hidden;
+            background: linear-gradient(#86bdea, #ddeef7 57%, #7cba54 57%, #4e8b38);
+            box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.06), 0 6px 18px rgba(15, 23, 42, 0.08);
+        }
+
+        .ww-svg { display: block; width: 100%; height: 100%; }
+
+        .ww-content { flex: 1; min-width: 0; }
+
+        .ww-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .ww-logo { display: block; height: 24px; width: auto; }
+
+        .ww-badge {
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            color: #c2410c;
+            border: 1px solid rgba(241, 88, 0, 0.45);
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        .ww-title {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.35;
+        }
+
+        .ww-punch {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: #c2410c;
+            line-height: 1.4;
+            margin-top: 2px;
+        }
+
+        .ww-text {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            margin-top: 8px;
+        }
+
+        .ww-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px 14px;
+            margin-top: 14px;
+        }
+
+        .ww-code {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            flex-wrap: wrap;
+        }
+
+        .ww-offer strong { color: #c2410c; font-weight: 700; }
+
+        .ww-code-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            min-width: 108px;
+            padding: 7px 12px;
+            font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: .12em;
+            color: #c2410c;
+            background: var(--surface);
+            border: 1.5px dashed rgba(241, 88, 0, 0.6);
+            border-radius: 7px;
+            cursor: pointer;
+            transition: background .15s, border-color .15s, color .15s;
+        }
+
+        .ww-code-btn:hover { background: rgba(241, 88, 0, 0.07); border-color: #F15800; }
+        .ww-code-btn:focus-visible { outline: 2px solid #F15800; outline-offset: 2px; }
+
+        .ww-code-btn.copied {
+            color: var(--green);
+            border-style: solid;
+            border-color: var(--green);
+            background: rgba(22, 163, 74, 0.06);
+        }
+
+        .ww-code-btn svg { flex-shrink: 0; }
+
+        .ww-cta {
+            margin-left: auto;
+            display: inline-flex;
+            align-items: center;
+            padding: 9px 20px;
+            background: #F15800;
+            color: #fff;
+            border-radius: 7px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background .18s, box-shadow .18s;
+        }
+
+        .ww-cta:hover {
+            background: #d14d00;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(241, 88, 0, 0.35);
+        }
+
+        .ww-note {
+            font-size: 0.72rem;
+            color: var(--text-faint);
+            margin-top: 8px;
+        }
+
+        @media (max-width: 640px) {
+            .ww-body { gap: 14px; padding-left: 6px; }
+            .ww-cta { margin-left: 0; width: 100%; justify-content: center; }
+        }
+
         /* ── Responsive ──────────────────────────────────────────────── */
         @media (max-width: 640px) {
             .panel { padding: 18px 16px; }
@@ -957,6 +1121,36 @@
         regarding the accuracy, adequacy, validity, reliability, availability, or completeness
         of any information.
     </p>
+
+    <!-- ── Partner banner: WildWatts ───────────────────────────────────── -->
+    <div class="ww-wrap">
+        <div class="panel ww-panel">
+            <div class="ww-body">
+                <div class="ww-scene" data-ww-scene></div>
+                <div class="ww-content">
+                    <div class="ww-head">
+                        <img src="images/wildwatts-logo-on-light.svg" alt="WildWatts" class="ww-logo" width="129" height="24">
+                        <span class="ww-badge">Partner</span>
+                    </div>
+                    <div class="ww-title">Want to increase your chances?</div>
+                    <div class="ww-punch">Try renting a miner from the solar farm on which the sun never <span style="white-space:nowrap;">sets. 🇬🇧</span></div>
+                    <p class="ww-text">WildWatts rents real Bitcoin and Dogecoin miners at its renewable-first UK solar sites, from £1 a day. No contract: follow your session live and keep what you mine.</p>
+                    <div class="ww-actions">
+                        <span class="ww-code">
+                            Use code
+                            <button type="button" class="ww-code-btn" onclick="copyWildWattsCode(this)" title="Copy the code SOLO">
+                                <span class="ww-code-text" aria-live="polite">SOLO</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            </button>
+                            <span class="ww-offer">for <strong>10% off</strong> your first credit top&#8209;up</span>
+                        </span>
+                        <a class="ww-cta" href="https://wildwatts.io/?ref=SOLO" target="_blank" rel="sponsored noopener">Visit WildWatts &rarr;</a>
+                    </div>
+                    <p class="ww-note">Our link fills in the code for you. If it doesn't, paste it into the referral code box when you sign up.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <hr class="divider">
 
@@ -1226,6 +1420,37 @@
         });
     }
 
+    function copyWildWattsCode(btn) {
+        var label = btn.querySelector('.ww-code-text');
+        function show(text, ok) {
+            label.textContent = text;
+            btn.classList.toggle('copied', ok);
+            clearTimeout(btn.wwTimer);
+            btn.wwTimer = setTimeout(function () {
+                label.textContent = 'SOLO';
+                btn.classList.remove('copied');
+            }, 1800);
+        }
+        function fallbackCopy() {
+            var ta = document.createElement('textarea');
+            ta.value = 'SOLO';
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            var ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            show(ok ? 'Copied!' : 'Failed', ok);
+        }
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText('SOLO').then(function () { show('Copied!', true); }, fallbackCopy);
+        } else {
+            fallbackCopy();
+        }
+    }
+
     function generateWidget() {
         const curr = document.getElementById('w-curr').value;
         const hash = document.getElementById('w-hash').value;
@@ -1360,5 +1585,6 @@
     document.getElementById(chosen.textEl).textContent = chosen.texts[Math.floor(Math.random() * chosen.texts.length)];
 }());
 </script>
+<script src="js/wildwatts-scene.js?v=4" defer></script>
 </body>
 </html>

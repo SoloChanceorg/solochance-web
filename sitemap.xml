@@ -44,6 +44,20 @@
     </url>
 
     <url>
+        <loc>https://solochance.org/rentals.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://solochance.org/scifi/rentals.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <url>
         <loc>https://solochance.org/groups.html</loc>
         <lastmod>2026-08-22</lastmod>
         <changefreq>weekly</changefreq>
